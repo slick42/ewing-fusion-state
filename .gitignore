@@ -1,0 +1,22 @@
+# Allowlist: ignore everything, then un-ignore only what belongs in the repo.
+# This keeps data, outputs, notebooks, old scripts and the CellGemma export out of git
+# even if you run `git init` directly in the Practicum folder.
+*
+
+!.gitignore
+!README.md
+
+# scripts
+!config.R
+!01_rna_de_enrichment.R
+!02_atac_analysis.R
+!03_figures.R
+!03b_umap.R
+!04_target_prioritization.R
+!05_primary_tumors.R
+!06_tumor_selectivity_tead.R
+
+# R housekeeping (already covered by the "*" rule above; listed so it is obvious)
+.Rhistory
+.RData
+.Rproj.user/
